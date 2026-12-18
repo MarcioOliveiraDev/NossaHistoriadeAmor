@@ -1,0 +1,2 @@
+Opcional: coloque aqui cenario1.jpg ... cenario5.jpg (uma foto de fundo por fase, na ordem 2011, 2015, 2017, 2023, 2026).
+Se o arquivo existir, ele substitui o cenário desenhado daquela fase.
