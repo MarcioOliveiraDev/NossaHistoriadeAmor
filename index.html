@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Nossa História de Amor — o jogo</title>
+<meta name="claude:search" content="Jogo de luta lateral (beat 'em up) em pixel art com cinco fases, de 2011 a 2026, que conta a história de um casal e da filha. Você anda, golpeia, pula e usa um golpe especial de amor para vencer inimigos e chefes. Funciona com teclado ou com controles de toque no celular. Parecido com Streets of Rage ou Final Fight.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c" width="800" height="450"></canvas>
+<div id="touch" class="hidden">
+  <div id="pad"><div id="knob"></div></div>
+  <div id="btns">
+    <button data-b="atk">GOLPE</button><button data-b="jump">PULO</button><button data-b="sp">&#9829;</button><button data-b="swap">TROCAR</button>
+  </div>
+  <div id="top"><button id="pauseB">II</button><button id="muteB">&#9834;</button></div>
+</div>
+<div id="nameBox" style="display:none"><div class="nl">Seu nome no ranking</div><input id="nameIn" maxlength="12" autocomplete="off" autocapitalize="characters" placeholder="Digite aqui"><div class="nb"><button id="nameBtn">SALVAR</button><button id="nameSkip">PULAR</button></div></div>
+<script src="js/00-atlas.js"></script>
+<script src="js/01-config-utils-audio.js"></script>
+<script src="js/02-input-cenarios.js"></script>
+<script src="js/03-entidades-combate.js"></script>
+<script src="js/04-desenho-hud.js"></script>
+<script src="js/05-fases-menus-loop.js"></script>
+</body></html>
